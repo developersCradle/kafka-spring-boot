@@ -1,6 +1,7 @@
-# Section 01: Introduction.
+# Section 06: Kafka Connect Standalone mode - In Docker container. ✅
 
-Introduction.
+Kafka Connect Standalone mode - In Docker container.
 
 # What I learned.
+
 

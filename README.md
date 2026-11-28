@@ -1,17 +1,22 @@
 <!-- 
 We are using following structure:
 
-<p align="center">
+<p 
+align="center">
     <img
-     src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
+    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
     alt="Jackson quick start json serialization with java made easy caption!"
-    style="width:1600px;height:120px;"/>
+    style="width:1600px;height:120px;"
+    />
 </p> 
-<p align="center">
+<p 
+align="center">
     <img
-    id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
+    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
+    id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" 
     alt="Jackson quick start json serialization with java made easy description!"
-    style="width:590px; height:160px;" />
+    style="width:590px; height:160px;" 
+    />
 </p>
 -->
 
@@ -51,7 +56,11 @@ Template for the task/exercies:
  -->
 
 <p align="center">
-    <img id="studying" src="message and streaming platforms.png" style="height: 300px; width: 600px;">
+    <img
+    src="Message_And_Streaming_Platforms_Graphics.png"  
+    id="Message_And_Streaming_Platforms_Graphics?trk=public_profile_see-credential" 
+    style="height: 300px; width: 600px;"
+    />
 </p>
 
 - For these courses one should configure **GIT** for handle projects.
@@ -60,34 +69,48 @@ Template for the task/exercies:
 
 <details>
 
-<summary id="Kafka the progress" open="true"> <b>Kafka course map!</b> </summary>
+<summary 
+id="Kafka_Progression_Order?trk=public_profile_see-credential"
+open="true"
+alt="Kafka progression order here!"
+/> 
+<b>Kafka course map!</b> </summary>
 
 <br>
 
 <p align="center">
-    <img src="courseMap.png" alt="reactive programming" width="400"/>
+    <img 
+    src="Course_Progression_Graphics.png" 
+    alt="Course progression graphics!" 
+    width="500"
+    />
 </p>
 
-1. You can take this course first: [Apache Kafka for Beginners - Learn Kafka by Hands-On](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/).
-2. You can take the this course second: [Apache Kafka for Developers using Spring Boot LatestEdition](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/?).
-
-<!-- todo check this one, if this is meaningfull! -->
+1. **First** course:
+    - 🎓 Course in Udemy: **Apache Kafka for Beginners - Learn Kafka by Hands-On** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Beginners - Learn Kafka by Hands-On** ✍🏻: [Learning Diary](#)!
+2. **Second** course:
+    - 🎓 Course in Udemy: **Apache Kafka for Developers using Spring Boot LatestEdition** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Developers using Spring Boot LatestEdition** ✍🏻: [Learning Diary](#)!
 
 </details>
 
 <p align="center">
     <img
-     src="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption.png"
+    src="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption.png"
     alt="Apache kafka for beginners learn kafka by hands on caption!"
-    style="width:1600px;height:120px;"/>
+    id="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption?trk=public_profile_see-credential"
+    style="width:1600px;height:120px;"
+    />
 </p> 
 <p align="center">
     <img
-    id="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Description?trk=public_profile_see-credential" src="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Description.PNG"
+    src="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Description.PNG"
     alt="Apache kafka for beginners learn kafka by hands on description!"
-    style="width:590px; height:160px;" />
+    id="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Description?trk=public_profile_see-credential" 
+    style="width:590px; height:160px;" 
+    />
 </p>
-
 
 All course material from *Apache Kafka for Beginners Learn Kafka by Hands On*
 by **Pragmatic Code School** ©. 
@@ -102,7 +125,7 @@ This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/Inte
 
 Also, the course projects are migrated to the use the ![Maven](https://img.shields.io/badge/apachemaven-C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white) since I am more familiar with it.
 
-[The course at Udemy](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/). 
+[Course at Udemy](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/). 
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
 
@@ -111,9 +134,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="dummy!" 
+    style="width:650px;height:490px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="dummy!" 
+    id="dumm?trk=public_profile_see-credential"
+    style="width:590px;height:440px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -143,15 +178,19 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p align="center">
     <img
-     src="Apache_Kafka_For_Developers_Using_Spring_Boot_Caption.png"
+    src="Apache_Kafka_For_Developers_Using_Spring_Boot_Caption.png"
+    id="Apache_Kafka_For_Developers_Using_Spring_Boot_Caption?trk=public_profile_see-credential"
     alt="Apache kafka for developers using spring boot caption!"
-    style="width:1600px;height:120px;"/>
+    style="width:1600px;height:120px;"
+    />
 </p> 
 <p align="center">
     <img
-    id="Apache_Kafka_For_Developers_Using_Spring_Boot_Description?trk=public_profile_see-credential" src="Apache_Kafka_For_Developers_Using_Spring_Boot_Description.PNG"
+    src="Apache_Kafka_For_Developers_Using_Spring_Boot_Description.PNG"
+    id="Apache_Kafka_For_Developers_Using_Spring_Boot_Description?trk=public_profile_see-credential"
     alt="Apache kafka for developers using spring boot description!"
-    style="width:590px; height:160px;" />
+    style="width:590px; height:160px;" 
+    />
 </p>
 
 All course material from *Apache Kafka for Developers using Spring Boot*
@@ -159,7 +198,7 @@ by **Pragmatic Code School** ©.
 
 > A tight delivery schedule forced me to integrate several critical banking streams in record time. While running the tests, the embedded Kafka setup began acting unpredictably—messages vanished, consumers stalled, and nothing made sense at first. 🐟
 >
-> Luckily, I had completed a training not long before, and one of its modules clicked immediately. It guided me straight to the root cause: a hidden mismatch in the Kafka serialization layer that was quietly breaking the entire flow.🐟 <br><br> ~ DevelopersCradle
+> Luckily, I had completed a training not long before, and one of its modules clicked immediately. It guided me straight to the root cause: a hidden mismatch in the Kafka serialization layer that was quietly breaking the entire flow. 🐟 <br><br> ~ DevelopersCradle
 
 Contains my own notes with some course material to enforce learning experience.
 
@@ -167,7 +206,7 @@ This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/Inte
 
 Also, the course projects are migrated to the use the ![Maven](https://img.shields.io/badge/apachemaven-C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white) since I am more familiar with it.
 
-[The course at Udemy](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/). 
+[Course at Udemy](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/). 
 
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
@@ -177,10 +216,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
-
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="dummy!" 
+    style="width:650px;height:490px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="dummy!" 
+    id="dumm?trk=public_profile_see-credential"
+    style="width:590px;height:440px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -223,13 +273,23 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
     style="width:1600px;height:120px;"/>
 </p>  -->
 
+#### The Quizzes and Labs.
+
+* **Section 01**:
+    * *Quiz*:
+        * [Some here](#).
+    * *Coding Exercise*:
+        * [Some here](#).
+
 # Kafka Connect - Building Data Pipelines With Kafka.
 
 <p align="center">
     <img
-    id="Kafka_Connect_Building_Data-Pipelines_With_Kafka_Description?trk=public_profile_see-credential" src="Kafka_Connect_Building_Data-Pipelines_With_Kafka_Description.PNG"
+    src="Kafka_Connect_Building_Data-Pipelines_With_Kafka_Description.PNG"
     alt="Kafka connect building data_pipelines with kafka description!"
-    style="width:590px; height:160px;" />
+    id="Kafka_Connect_Building_Data-Pipelines_With_Kafka_Description?trk=public_profile_see-credential" 
+    style="width:590px; height:160px;" 
+    />
 </p>
 
 All course material from *Kafka Connect - Building Data Pipelines With Kafka* by **Sergey Kargopolov** ©. 
@@ -249,11 +309,9 @@ This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/Inte
 
 Also, the course projects are migrated to the use the ![Maven](https://img.shields.io/badge/apachemaven-C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white) since I am more familiar with it.
 
-[The course at Udemy](https://www.udemy.com/course/kafka-connect-building-data-pipelines-with-kafka). 
+[Course at Udemy](https://www.udemy.com/course/kafka-connect-building-data-pipelines-with-kafka). 
 
 [Content maker](https://www.appsdeveloperblog.com/).
-
-
 
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
@@ -263,11 +321,22 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-
-<p align="center">
-    <img id="Kafka_Connect_Building_Data_Pipelines_With_Kafka_Certificate?trk=public_profile_see-credential" src="Kafka_Connect_Building_Data_Pipelines_With_Kafka_Certificate.jpg" alt="Kafka connect building data pipelines with kafka certificate!" width="600"/>
-</div>
-
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="dummy!" 
+    style="width:650px;height:490px;"
+    />
+    <img 
+    src="Kafka_Connect_Building_Data_Pipelines_With_Kafka_Certificate.jpg"
+    alt="Kafka connect building data pipelines with kafka certificate!"
+    id="Kafka_Connect_Building_Data_Pipelines_With_Kafka_Certificate?
+    trk=public_profile_see-credential" 
+    width="600"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -286,3 +355,11 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 #### Additional stuff.
 
 - [ ] todo.
+
+#### The Quizzes and Labs.
+
+* **Section 01**:
+    * *Quiz*:
+        * [Some here](#).
+    * *Coding Exercise*:
+        * [Some here](#).

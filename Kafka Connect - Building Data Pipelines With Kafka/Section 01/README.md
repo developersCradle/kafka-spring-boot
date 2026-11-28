@@ -1,6 +1,5 @@
-# Section 01: Introduction.
+# Section 01: Introduction. ✅
 
 Introduction.
 
 # What I learned.
-

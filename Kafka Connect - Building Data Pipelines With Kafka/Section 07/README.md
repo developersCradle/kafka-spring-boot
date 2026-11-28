@@ -1,6 +1,7 @@
-# Section 01: Introduction.
+# Section 07: Kafka Connect Cluster in Distributed Mode using CLI. ✅
 
-Introduction.
+Kafka Connect Cluster in Distributed Mode using CLI.
 
 # What I learned.
+
 

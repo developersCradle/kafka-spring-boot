@@ -1,6 +1,8 @@
-# Section 01: Introduction.
+# Section 08: Managing Kafka Connect Cluster running in Distributed mode with REST API. ✅
 
-Introduction.
+Managing Kafka Connect Cluster running in Distributed mode with REST API.
 
 # What I learned.
+
+
 

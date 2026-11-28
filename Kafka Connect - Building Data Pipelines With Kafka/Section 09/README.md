@@ -1,6 +1,8 @@
-# Section 01: Introduction.
+# Section 09: Kafka Connect Cluster in Distributed Mode with Docker. ✅
 
-Introduction.
+Kafka Connect Cluster in Distributed Mode with Docker.
 
 # What I learned.
+
+
 

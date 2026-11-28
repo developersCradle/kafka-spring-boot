@@ -1,6 +1,8 @@
-# Section 01: Introduction.
+# Section 04: Kafka Connect Connectors. ✅
 
-Introduction.
+Kafka Connect Connectors.
 
 # What I learned.
+
+
 

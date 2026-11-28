@@ -1,6 +1,7 @@
-# Section 01: Introduction.
+# Section 05: Kafka Connect Standalone mode - Using CLI scripts. ✅
 
-Introduction.
+Kafka Connect Standalone mode - Using CLI scripts.
 
 # What I learned.
+
 
