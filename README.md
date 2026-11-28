@@ -63,7 +63,7 @@ Template for the task/exercies:
     style="height: 300px; width: 600px;"
     /> <br>
     <text>
-        Contains <b>event-driven architecture</b>, <b>real-time messaging</b>, <b>data processing</b>, and <b>distributed systems</b>. 
+        🛰️ Contains <b>event-driven architecture</b>, <b>real-time messaging</b>, <b>data processing</b>, and <b>distributed systems</b>. 🛰️
     </text>
 </p>
 
