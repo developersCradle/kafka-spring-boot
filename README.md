@@ -57,11 +57,16 @@ Template for the task/exercies:
 
 <p align="center">
     <img
-    src="Message_And_Streaming_Platforms_Graphics.png"  
+    src="Message_And_Streaming_Platforms_Graphics.png"
     id="Message_And_Streaming_Platforms_Graphics?trk=public_profile_see-credential" 
+    alt="Message and streaming platforms graphics!"
     style="height: 300px; width: 600px;"
-    />
+    /> <br>
+    <text>
+        Contains <b>event-driven architecture</b>, <b>real-time messaging</b>, <b>data processing</b>, and <b>distributed systems</b>. 
+    </text>
 </p>
+
 
 - For these courses one should configure **GIT** for handle projects.
     - `git config --global http.postBuffer 524288000`.
@@ -88,10 +93,10 @@ alt="Kafka progression order here!"
 
 1. **First** course:
     - 🎓 Course in Udemy: **Apache Kafka for Beginners - Learn Kafka by Hands-On** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/)!
-        - ✍🏻 Course in learning diary: **Apache Kafka for Beginners - Learn Kafka by Hands-On** ✍🏻: [Learning Diary](#)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Beginners - Learn Kafka by Hands-On** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption?trk=public_profile_see-credential)!
 2. **Second** course:
     - 🎓 Course in Udemy: **Apache Kafka for Developers using Spring Boot LatestEdition** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/)!
-        - ✍🏻 Course in learning diary: **Apache Kafka for Developers using Spring Boot LatestEdition** ✍🏻: [Learning Diary](#)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Developers using Spring Boot LatestEdition** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Developers_Using_Spring_Boot_Caption?trk=public_profile_see-credential)!
 
 </details>
 
@@ -102,13 +107,14 @@ alt="Kafka progression order here!"
     id="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption?trk=public_profile_see-credential"
     style="width:1600px;height:120px;"
     />
-</p> 
+</p>
+
 <p align="center">
     <img
     src="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Description.PNG"
     alt="Apache kafka for beginners learn kafka by hands on description!"
     id="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Description?trk=public_profile_see-credential" 
-    style="width:590px; height:160px;" 
+    style="width:590px; height:200px;" 
     />
 </p>
 
@@ -183,13 +189,13 @@ align="center">
     alt="Apache kafka for developers using spring boot caption!"
     style="width:1600px;height:120px;"
     />
-</p> 
+</p>
 <p align="center">
     <img
     src="Apache_Kafka_For_Developers_Using_Spring_Boot_Description.PNG"
     id="Apache_Kafka_For_Developers_Using_Spring_Boot_Description?trk=public_profile_see-credential"
     alt="Apache kafka for developers using spring boot description!"
-    style="width:590px; height:160px;" 
+    style="width:590px; height:200px;" 
     />
 </p>
 
@@ -271,7 +277,8 @@ align="center">
      src="Apache_Kafka_For_Developers_Using_Spring_Boot_Caption.png"
     alt="Apache kafka for developers using spring boot caption!"
     style="width:1600px;height:120px;"/>
-</p>  -->
+</p>  
+-->
 
 #### The Quizzes and Labs.
 
@@ -281,7 +288,14 @@ align="center">
     * *Coding Exercise*:
         * [Some here](#).
 
-# Kafka Connect - Building Data Pipelines With Kafka.
+<p align="center">
+    <img
+    src="Kafka_Connect_Building_Data_Pipelines_With_Kafka_Caption.png"
+    alt="Kafka connect building data pipelines with kafka caption!"
+    id="Kafka_Connect_Building_Data_Pipelines_With_Kafka_Caption?trk=public_profile_see-credential"
+    style="width:1600px;height:120px;"
+    />
+</p>
 
 <p align="center">
     <img
@@ -342,15 +356,15 @@ align="center">
 
 #### Progress/Curriculum.
 
-- [x] [Section 01](#) - Introduction. ✅
-- [x] [Section 02](#) - Software. ✅
-- [x] [Section 03](#) - Apache Kafka Cluster. ✅
-- [x] [Section 04](#) - Kafka Connect Connectors. ✅
-- [x] [Section 05](#) - Kafka Connect Standalone mode - Using CLI scripts. ✅
-- [x] [Section 06](#) - Kafka Connect Standalone mode - In Docker container. ✅
-- [x] [Section 07](#) - Kafka Connect Cluster in Distributed Mode using CLI. ✅
-- [x] [Section 08](#) - Managing Kafka Connect Cluster running in Distributed mode with REST API. ✅
-- [x] [Section 09](#) - Kafka Connect Cluster in Distributed Mode with Docker. ✅
+- [x] [Section 01](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2001#section-01-introduction-) - Introduction. ✅
+- [x] [Section 02](https://github.com/developersCradle/kafka-spring-boot/blob/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2002/README.md#section-02-software-) - Software. ✅
+- [x] [Section 03](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2003#section-03-apache-kafka-cluster-) - Apache Kafka Cluster. ✅
+- [x] [Section 04](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2004#section-04-kafka-connect-connectors-) - Kafka Connect Connectors. ✅
+- [x] [Section 05](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2005#section-05-kafka-connect-standalone-mode---using-cli-scripts-) - Kafka Connect Standalone mode - Using CLI scripts. ✅
+- [x] [Section 06](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2006#section-06-kafka-connect-standalone-mode---in-docker-container-) - Kafka Connect Standalone mode - In Docker container. ✅
+- [x] [Section 07](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2007#section-07-kafka-connect-cluster-in-distributed-mode-using-cli-) - Kafka Connect Cluster in Distributed Mode using CLI. ✅
+- [x] [Section 08](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2008#section-08-managing-kafka-connect-cluster-running-in-distributed-mode-with-rest-api-) - Managing Kafka Connect Cluster running in Distributed mode with REST API. ✅
+- [x] [Section 09](https://github.com/developersCradle/kafka-spring-boot/tree/main/Kafka%20Connect%20-%20Building%20Data%20Pipelines%20With%20Kafka/Section%2009#section-09-kafka-connect-cluster-in-distributed-mode-with-docker-) - Kafka Connect Cluster in Distributed Mode with Docker. ✅
 
 #### Additional stuff.
 
