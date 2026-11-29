@@ -55,6 +55,21 @@ Template for the task/exercies:
 	- **Answer:** **D**. here can be the examplaniton!
  -->
 
+<p 
+align="center">
+    <img
+    src="Message_And_Streaming_Platforms_Caption.png" 
+    id="Message_And_Streaming_Platforms_Caption?
+    trk=public_profile_see-credential" 
+    alt="Message and streaming platforms caption!" 
+    width="900" height="140"
+    /> <br>
+    <text>
+        🛰️ Contains <b>event-driven architecture</b>, <b>real-time messaging</b>, <b>data processing</b>, and <b>distributed systems</b>. 🛰️
+    </text>
+</p>
+
+
 <p align="center">
     <img
     src="Message_And_Streaming_Platforms_Graphics.png"
@@ -62,11 +77,8 @@ Template for the task/exercies:
     alt="Message and streaming platforms graphics!"
     style="height: 300px; width: 600px;"
     /> <br>
-    <text>
-        🛰️ Contains <b>event-driven architecture</b>, <b>real-time messaging</b>, <b>data processing</b>, and <b>distributed systems</b>. 🛰️
-    </text>
+   
 </p>
-
 
 - For these courses one should configure **GIT** for handle projects.
     - `git config --global http.postBuffer 524288000`.
@@ -121,9 +133,9 @@ alt="Kafka progression order here!"
 All course material from *Apache Kafka for Beginners Learn Kafka by Hands On*
 by **Pragmatic Code School** ©. 
 
-> I was faced with speedy deadlines for integrating crucial bank connections. During testing, some of the embedded Kafka test pieces were behaving strangely, and messages weren’t being consumed as expected. 🐟
+> While working on the **DSOP** (**D**igital **S**amhandling **O**ffentlig **P**rivat) technical connectivity mapping for the Norwegian financial industry, I ran into an unexpected issue with Embedded Kafka. Despite using exactly the same configuration as in another project where everything worked perfectly, Kafka kept failing in my local environment. 🐟
 >
-> Thankfully, a recent course I had taken proved crucial. It helped me pinpoint subtle serialization issues in the Kafka workflows. 🐟<br><br> ~ *DevelopersCradle*
+> Thankfully, the concepts I had recently learned helped me dig deeper into Kafka's internals and troubleshoot the issue systematically. Rather than assuming the configuration was wrong, I could better understand how the embedded broker interacted with the application and identify where things were going wrong. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own notes with some course material to enforce learning experience.
 
@@ -144,14 +156,14 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 id="Logo_Combination" 
 align="center">
     <img
-    src="#" 
+    src="Idea_Of_Better_Kafka_Connections.gif" 
     alt="dummy!" 
-    style="width:650px;height:490px;"
+    style="width:550px;height:490px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="dummy!" 
-    id="dumm?trk=public_profile_see-credential"
+    src="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Certificate.jpg" 
+    alt="Apache kafka for beginners learn kafka by hands on certificate!" 
+    id="Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Certificate?trk=public_profile_see-credential"
     style="width:590px;height:440px;"
     />
 </p>
@@ -165,16 +177,16 @@ align="center">
 - [x] [Section 03](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2003#section-03-getting-started-with-kafka) - Getting Started with Kafka. ✅
 - [x] [Section 04](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2004#section-04-download-and-install-kafka) - Download and Install Kafka. ✅
 - [x] [Section 05](https://github.com/developersCradle/kafka-spring-boot/blob/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2005/README.md#section-05-source-code-for-this-course) - Source Code for this Course. ✅
-- [ ] [Section 06](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2006#section-06-understanding-kafka-components-and-its-internals---theory--hands-on) - Understanding Kafka Components and its Internals - (Theory + Hands On). ⚠️ In progress! ⚠️
-- [ ] [Section 07](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2007#section-07-kafka-producer-api---hands-on) - Kafka Producer API - Hands On. ⚠️ In progress! ⚠️
-- [ ] [Section 08](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2008#section-08-kafka-producer-api---guaranteed-message-delivery-configurations) - Kafka Producer API - Guaranteed Message Delivery Configurations. ⚠️ In progress! ⚠️
-- [ ] [Section 09](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2009#section-09-kafka-consumer-api---hands-on) - Kafka Consumer API - Hands On. ⚠️ In progress! ⚠️
-- [ ] [Section 10](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2010#section-10-consumer-groups--consumer-rebalance---hands-on) - Consumer Groups & Consumer Rebalance - Hands On. ⚠️ In progress! ⚠️
-- [ ] [Section 11](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2011#section-11-consumer-offsets---default-and-manual-offset-management---hands-on) - Consumer Offsets - Default and Manual Offset Management - Hands On. ⚠️ In progress! ⚠️
-- [ ] [Section 12](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2012#section-12-consumer-rebalance-listeners---hands-on) - Consumer Rebalance Listeners - Hands On. ⚠️ In progress! ⚠️
-- [ ] [Section 13](#) - Kafka Consumer - seekToBeginning(), seekToEnd() & seek() - Hands On. ⚠️ In progress! ⚠️
-- [ ] [Section 14](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2014#section-14-custom-serializer-and-deserializers-in-kafka---hands-on) - Custom Serializer and Deserializers in Kafka - Hands On. ⚠️ In progress! ⚠️
-- [ ] [Section 15](#) - Bonus Section. ⚠️ In progress! ⚠️
+- [x] [Section 06](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2006#section-06-understanding-kafka-components-and-its-internals---theory--hands-on) - Understanding Kafka Components and its Internals - (Theory + Hands On). ✅
+- [x] [Section 07](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2007#section-07-kafka-producer-api---hands-on) - Kafka Producer API - Hands On. ✅
+- [x] [Section 08](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2008#section-08-kafka-producer-api---guaranteed-message-delivery-configurations) - Kafka Producer API - Guaranteed Message Delivery Configurations. ✅
+- [x] [Section 09](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2009#section-09-kafka-consumer-api---hands-on) - Kafka Consumer API - Hands On. ✅
+- [x] [Section 10](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2010#section-10-consumer-groups--consumer-rebalance---hands-on) - Consumer Groups & Consumer Rebalance - Hands On. ✅
+- [x] [Section 11](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2011#section-11-consumer-offsets---default-and-manual-offset-management---hands-on) - Consumer Offsets - Default and Manual Offset Management - Hands On. ✅
+- [x] [Section 12](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2012#section-12-consumer-rebalance-listeners---hands-on) - Consumer Rebalance Listeners - Hands On. ✅
+- [x] [Section 13](#) - Kafka Consumer - seekToBeginning(), seekToEnd() & seek() - Hands On. ✅
+- [x] [Section 14](https://github.com/developersCradle/kafka-spring-boot/tree/main/Apache%20Kafka%20for%20Beginners%20Learn%20Kafka%20by%20Hands%20On/Section%2014#section-14-custom-serializer-and-deserializers-in-kafka---hands-on) - Custom Serializer and Deserializers in Kafka - Hands On. ✅
+- [x] [Section 15](#) - Bonus Section. ✅
 
 #### Additional stuff.
 
